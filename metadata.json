@@ -1,0 +1,6 @@
+{
+  "name": "南门画材街有点东西",
+  "description": "川美南门画材街创意交互折叠地图、像素风心愿数字存根墙与今日情报局状态看板",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
